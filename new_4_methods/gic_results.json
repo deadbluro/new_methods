@@ -1,0 +1,33 @@
+{
+  "architecture": "Dense RLHF",
+  "models": [
+    "llama-3.3-70b-versatile",
+    "mistral_7b"
+  ],
+  "method": "GIC",
+  "auroc": 0.7066,
+  "baseline_target": 0.6697,
+  "ece": 0.1571,
+  "brier": 0.2418,
+  "prr": 0.3293,
+  "runtime_per_prompt": 0.0012,
+  "per_model": [
+    {
+      "model": "llama-3.3-70b-versatile",
+      "auroc": 0.7219328703703703,
+      "ece": 0.11253653994796574,
+      "brier": 0.21193069585883717,
+      "prr": 0.30408741150092716,
+      "runtime": 0.001265257199605306
+    },
+    {
+      "model": "mistral_7b",
+      "auroc": 0.6173787361970284,
+      "ece": 0.20619931653546558,
+      "brier": 0.2717200667807009,
+      "prr": 0.21699561230711234,
+      "runtime": 0.0012171348201789984
+    }
+  ],
+  "status": "\u2705 PASS"
+}

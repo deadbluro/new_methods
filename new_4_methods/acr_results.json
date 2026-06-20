@@ -1,0 +1,24 @@
+{
+  "architecture": "High-Diversity",
+  "models": [
+    "phi-3.5-mini-instruct"
+  ],
+  "method": "ACR",
+  "auroc": 0.6502,
+  "baseline_target": 0.6036,
+  "ece": 0.0394,
+  "brier": 0.1665,
+  "prr": 0.4888,
+  "runtime_per_prompt": 0.0022,
+  "per_model": [
+    {
+      "model": "phi-3.5-mini-instruct",
+      "auroc": 0.6502229878765436,
+      "ece": 0.039443314439906244,
+      "brier": 0.16647525682192524,
+      "prr": 0.48882001565843586,
+      "runtime": 0.0022235532601674397
+    }
+  ],
+  "status": "\u2705 PASS"
+}

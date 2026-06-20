@@ -1,0 +1,134 @@
+[
+  {
+    "architecture": "Dense RLHF",
+    "models": [
+      "llama-3.3-70b-versatile",
+      "mistral_7b"
+    ],
+    "method": "GIC",
+    "auroc": 0.7066,
+    "baseline_target": 0.6697,
+    "ece": 0.1571,
+    "brier": 0.2418,
+    "prr": 0.3293,
+    "runtime_per_prompt": 0.0012,
+    "per_model": [
+      {
+        "model": "llama-3.3-70b-versatile",
+        "auroc": 0.7219328703703703,
+        "ece": 0.11253653994796574,
+        "brier": 0.21193069585883717,
+        "prr": 0.30408741150092716,
+        "runtime": 0.001265257199605306
+      },
+      {
+        "model": "mistral_7b",
+        "auroc": 0.6173787361970284,
+        "ece": 0.20619931653546558,
+        "brier": 0.2717200667807009,
+        "prr": 0.21699561230711234,
+        "runtime": 0.0012171348201789984
+      }
+    ],
+    "status": "\u2705 PASS"
+  },
+  {
+    "architecture": "MoE",
+    "models": [
+      "llama-4-scout-17b-16e-instruct",
+      "qwen3.6_27b"
+    ],
+    "method": "MPSS",
+    "auroc": 0.6529,
+    "baseline_target": 0.6419,
+    "ece": 0.2105,
+    "brier": 0.2731,
+    "prr": 0.3072,
+    "runtime_per_prompt": 0.0027,
+    "per_model": [
+      {
+        "model": "llama-4-scout-17b-16e-instruct",
+        "auroc": 0.6361179087875417,
+        "ece": 0.24983302069235017,
+        "brier": 0.2942504036831397,
+        "prr": 0.22127765223275994,
+        "runtime": 0.0017643022537231446
+      },
+      {
+        "model": "qwen3.6_27b",
+        "auroc": 0.6961659840193379,
+        "ece": 0.17209143492962434,
+        "brier": 0.2518953130644679,
+        "prr": 0.4343118842280025,
+        "runtime": 0.003655330565616563
+      }
+    ],
+    "status": "\u2705 PASS"
+  },
+  {
+    "architecture": "High-Diversity",
+    "models": [
+      "phi-3.5-mini-instruct"
+    ],
+    "method": "ACR",
+    "auroc": 0.6502,
+    "baseline_target": 0.6036,
+    "ece": 0.0394,
+    "brier": 0.1665,
+    "prr": 0.4888,
+    "runtime_per_prompt": 0.0022,
+    "per_model": [
+      {
+        "model": "phi-3.5-mini-instruct",
+        "auroc": 0.6502229878765436,
+        "ece": 0.039443314439906244,
+        "brier": 0.16647525682192524,
+        "prr": 0.48882001565843586,
+        "runtime": 0.0022235532601674397
+      }
+    ],
+    "status": "\u2705 PASS"
+  },
+  {
+    "architecture": "Dense Base",
+    "models": [
+      "llama-3.1-8b-instant",
+      "qwen2.5_3b_instruct",
+      "qwen3_32b"
+    ],
+    "method": "FPK",
+    "auroc": 0.6312,
+    "baseline_target": 0.6036,
+    "ece": 0.1042,
+    "brier": 0.2186,
+    "prr": 0.3005,
+    "runtime_per_prompt": 0.0016,
+    "per_model": [
+      {
+        "model": "llama-3.1-8b-instant",
+        "auroc": 0.7543572984749455,
+        "ece": 0.1535278689223595,
+        "brier": 0.21703460472968042,
+        "prr": 0.5756532072103417,
+        "runtime": 0.0012054010232289633
+      },
+      {
+        "model": "qwen2.5_3b_instruct",
+        "auroc": 0.6022705705757518,
+        "ece": 0.034242238294270616,
+        "brier": 0.15738274249742498,
+        "prr": 0.29105624260085944,
+        "runtime": 0.0015372657775878907
+      },
+      {
+        "model": "qwen3_32b",
+        "auroc": 0.5399944055944056,
+        "ece": 0.18698288041791525,
+        "brier": 0.2812963752800508,
+        "prr": 0.010779716240665262,
+        "runtime": 0.0019169652462005615
+      }
+    ],
+    "status": "\u2705 PASS"
+  }
+]

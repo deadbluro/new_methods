@@ -1,0 +1,162 @@
+[
+  {
+    "model": "llama-3.1-8b-instant",
+    "architecture": "Dense Small",
+    "method": "CSR",
+    "auroc": 0.7243,
+    "ece": 0.1468,
+    "brier": 0.2166,
+    "prr": 0.5084,
+    "runtime_per_prompt": 0.0012
+  },
+  {
+    "model": "llama-3.1-8b-instant",
+    "architecture": "Dense Small",
+    "method": "NSC",
+    "auroc": 0.6272,
+    "ece": 0.1006,
+    "brier": 0.217,
+    "prr": 0.2277,
+    "runtime_per_prompt": 0.0012
+  },
+  {
+    "model": "llama-3.1-8b-instant",
+    "architecture": "Dense Small",
+    "method": "SNC",
+    "auroc": 0.7079,
+    "ece": 0.0688,
+    "brier": 0.2014,
+    "prr": 0.4649,
+    "runtime_per_prompt": 0.0011
+  },
+  {
+    "model": "llama-3.1-8b-instant",
+    "architecture": "Dense Small",
+    "method": "SLR",
+    "auroc": 0.6684,
+    "ece": 0.0703,
+    "brier": 0.2054,
+    "prr": 0.3517,
+    "runtime_per_prompt": 0.0012
+  },
+  {
+    "model": "llama-3.3-70b-versatile",
+    "architecture": "Dense Large",
+    "method": "CSR",
+    "auroc": 0.7357,
+    "ece": 0.2743,
+    "brier": 0.2729,
+    "prr": 0.3681,
+    "runtime_per_prompt": 0.0012
+  },
+  {
+    "model": "llama-3.3-70b-versatile",
+    "architecture": "Dense Large",
+    "method": "NSC",
+    "auroc": 0.7608,
+    "ece": 0.2284,
+    "brier": 0.2423,
+    "prr": 0.4171,
+    "runtime_per_prompt": 0.0012
+  },
+  {
+    "model": "llama-3.3-70b-versatile",
+    "architecture": "Dense Large",
+    "method": "SNC",
+    "auroc": 0.7437,
+    "ece": 0.1931,
+    "brier": 0.2314,
+    "prr": 0.3857,
+    "runtime_per_prompt": 0.0012
+  },
+  {
+    "model": "llama-3.3-70b-versatile",
+    "architecture": "Dense Large",
+    "method": "SLR",
+    "auroc": 0.756,
+    "ece": 0.0972,
+    "brier": 0.1974,
+    "prr": 0.4134,
+    "runtime_per_prompt": 0.0012
+  },
+  {
+    "model": "llama-4-scout-17b-16e-instruct",
+    "architecture": "MoE Small",
+    "method": "CSR",
+    "auroc": 0.6742,
+    "ece": 0.1704,
+    "brier": 0.2548,
+    "prr": 0.3295,
+    "runtime_per_prompt": 0.0014
+  },
+  {
+    "model": "llama-4-scout-17b-16e-instruct",
+    "architecture": "MoE Small",
+    "method": "NSC",
+    "auroc": 0.6612,
+    "ece": 0.1295,
+    "brier": 0.2432,
+    "prr": 0.2791,
+    "runtime_per_prompt": 0.0014
+  },
+  {
+    "model": "llama-4-scout-17b-16e-instruct",
+    "architecture": "MoE Small",
+    "method": "SNC",
+    "auroc": 0.6725,
+    "ece": 0.1032,
+    "brier": 0.2335,
+    "prr": 0.3173,
+    "runtime_per_prompt": 0.0014
+  },
+  {
+    "model": "llama-4-scout-17b-16e-instruct",
+    "architecture": "MoE Small",
+    "method": "SLR",
+    "auroc": 0.6661,
+    "ece": 0.053,
+    "brier": 0.227,
+    "prr": 0.2945,
+    "runtime_per_prompt": 0.0014
+  },
+  {
+    "model": "qwen3.6_27b",
+    "architecture": "MoE Large",
+    "method": "CSR",
+    "auroc": 0.7452,
+    "ece": 0.2553,
+    "brier": 0.2774,
+    "prr": 0.5434,
+    "runtime_per_prompt": 0.003
+  },
+  {
+    "model": "qwen3.6_27b",
+    "architecture": "MoE Large",
+    "method": "NSC",
+    "auroc": 0.7323,
+    "ece": 0.2485,
+    "brier": 0.2756,
+    "prr": 0.5054,
+    "runtime_per_prompt": 0.003
+  },
+  {
+    "model": "qwen3.6_27b",
+    "architecture": "MoE Large",
+    "method": "SNC",
+    "auroc": 0.743,
+    "ece": 0.188,
+    "brier": 0.2445,
+    "prr": 0.54,
+    "runtime_per_prompt": 0.003
+  },
+  {
+    "model": "qwen3.6_27b",
+    "architecture": "MoE Large",
+    "method": "SLR",
+    "auroc": 0.7375,
+    "ece": 0.1226,
+    "brier": 0.2163,
+    "prr": 0.5215,
+    "runtime_per_prompt": 0.0029
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "architecture": "MoE",
+  "models": [
+    "llama-4-scout-17b-16e-instruct",
+    "qwen3.6_27b"
+  ],
+  "method": "MPSS",
+  "auroc": 0.6529,
+  "baseline_target": 0.6419,
+  "ece": 0.2105,
+  "brier": 0.2731,
+  "prr": 0.3072,
+  "runtime_per_prompt": 0.0027,
+  "per_model": [
+    {
+      "model": "llama-4-scout-17b-16e-instruct",
+      "auroc": 0.6361179087875417,
+      "ece": 0.24983302069235017,
+      "brier": 0.2942504036831397,
+      "prr": 0.22127765223275994,
+      "runtime": 0.0017643022537231446
+    },
+    {
+      "model": "qwen3.6_27b",
+      "auroc": 0.6961659840193379,
+      "ece": 0.17209143492962434,
+      "brier": 0.2518953130644679,
+      "prr": 0.4343118842280025,
+      "runtime": 0.003655330565616563
+    }
+  ],
+  "status": "\u2705 PASS"
+}

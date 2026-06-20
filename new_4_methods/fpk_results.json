@@ -1,0 +1,42 @@
+{
+  "architecture": "Dense Base",
+  "models": [
+    "llama-3.1-8b-instant",
+    "qwen2.5_3b_instruct",
+    "qwen3_32b"
+  ],
+  "method": "FPK",
+  "auroc": 0.6312,
+  "baseline_target": 0.6036,
+  "ece": 0.1042,
+  "brier": 0.2186,
+  "prr": 0.3005,
+  "runtime_per_prompt": 0.0016,
+  "per_model": [
+    {
+      "model": "llama-3.1-8b-instant",
+      "auroc": 0.7543572984749455,
+      "ece": 0.1535278689223595,
+      "brier": 0.21703460472968042,
+      "prr": 0.5756532072103417,
+      "runtime": 0.0012054010232289633
+    },
+    {
+      "model": "qwen2.5_3b_instruct",
+      "auroc": 0.6022705705757518,
+      "ece": 0.034242238294270616,
+      "brier": 0.15738274249742498,
+      "prr": 0.29105624260085944,
+      "runtime": 0.0015372657775878907
+    },
+    {
+      "model": "qwen3_32b",
+      "auroc": 0.5399944055944056,
+      "ece": 0.18698288041791525,
+      "brier": 0.2812963752800508,
+      "prr": 0.010779716240665262,
+      "runtime": 0.0019169652462005615
+    }
+  ],
+  "status": "\u2705 PASS"
+}
