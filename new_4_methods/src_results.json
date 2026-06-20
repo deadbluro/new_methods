@@ -1,0 +1,13 @@
+{
+    "architecture": "MoE",
+    "method": "SRC",
+    "models": [
+        "llama-4-scout-17b-16e-instruct",
+        "qwen3.6_27b"
+    ],
+    "auroc": 0.7002,
+    "ece": 0.0849,
+    "brier": 0.2224,
+    "prr": 0.4423,
+    "runtime_per_prompt": 0.0008
+}

@@ -1,0 +1,13 @@
+{
+    "architecture": "Dense RLHF",
+    "method": "AAE",
+    "models": [
+        "llama-3.3-70b-versatile",
+        "mistral_7b"
+    ],
+    "auroc": 0.7203,
+    "ece": 0.059,
+    "brier": 0.2157,
+    "prr": 0.3906,
+    "runtime_per_prompt": 0.0004
+}

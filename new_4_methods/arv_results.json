@@ -1,0 +1,12 @@
+{
+    "architecture": "High-Diversity",
+    "method": "ARV",
+    "models": [
+        "phi-3.5-mini-instruct"
+    ],
+    "auroc": 0.6334,
+    "ece": 0.0588,
+    "brier": 0.1693,
+    "prr": 0.4467,
+    "runtime_per_prompt": 0.0008
+}
